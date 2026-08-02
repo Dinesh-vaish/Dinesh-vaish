@@ -1,102 +1,106 @@
-# 💫 Hi 👋, I'm Dinesh 
-**A passionate System Design & Architecture Engineer || DevOps Engineer  from Indore**
+# Hi, I'm Dinesh Kumar
 
-Email Me 👉 ✉️ **dineshvaaishya210@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-👨‍💻 Aspiring Software Engineer with a strong foundation in Computer Science  
-🧠 Focused on System Design, Backend Development & Scalable Architectures  
-🚀 Continuously learning and building real-world projects
-## 🔗 I am a Computer Science Engineer 😊😊
----
+### Aspiring Data Engineer | Python | SQL | ETL | Pandas | PySpark | AWS
 
-## 🌐 Socials
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/dineshvaish.bsky.social)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4bY57hBh)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dineshvaish__)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dineshvaish-kumar2005-d-i-n-e-s-h)
-[![Quora](https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white)](https://quora.com/profile/Dinesh-Kumar-Vaishay)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@DineshKarthik_9)
-[![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/Dinesh-Chaudhary-Kumar-Bais-BabuRam-Singh-Vaishay)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dineshbais2005@gmail.com)
+I'm a Computer Science Engineering student passionate about Data Engineering, Data Processing, ETL Pipelines, SQL, and Cloud Technologies.
+
+I enjoy transforming raw data into clean, structured, and meaningful datasets and building practical data solutions using modern technologies.
+
+Location: Indore, India  
+Email: dineshbais2005@gmail.com
 
 ---
-## 💻 Tech Stack
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+## About Me
 
-### Web & Backend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+- Computer Science Engineering student
+- Aspiring Data Engineer
+- Building data solutions using Python and Pandas
+- Strong interest in SQL and Database Management
+- Learning and building ETL / ELT pipelines
+- Exploring PySpark and Big Data processing
+- Learning AWS Cloud and Data Engineering services
+- Improving Data Structures, Algorithms, and Problem Solving
+- Building real-world Data Engineering projects
 
-### Databases & Cloud
+---
+
+## Data Engineering Skills
+
+### Programming and Data Processing
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Databases and SQL
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apache-tomcat&logoColor=black)
+### Big Data
 
----
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
 
-## 🚧 What I’m Working On
-* 📐 Learning **System Design & Low-Level Design (LLD)**
-* 🧩 Strengthening **Data Structures & Algorithms**
-* 🔧 Building backend projects using **Java & REST APIs**
+### Cloud and Data Engineering
 
----
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 
-## 🚀 Featured Projects
-* 🔹 **Student Management System** – Java, MySQL  
-* 🔹 **Portfolio Website** – HTML, CSS, JavaScript  
-* 🔹 **Backend REST API** – Java (In Progress)
+### Tools and Version Control
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 📚 Currently Learning
-* 📘 Advanced Java & Backend Architecture
-* ☁️ Cloud Fundamentals (Google Cloud)
-* ⚙️ CI/CD & DevOps Basics
+## Data Engineering Concepts
+
+- ETL / ELT Pipelines
+- Data Extraction
+- Data Cleaning and Transformation
+- Data Validation
+- Data Quality Checks
+- Data Processing
+- SQL and Database Management
+- Batch Processing
+- Data Warehousing Fundamentals
+- Big Data Fundamentals
+- Cloud Data Storage
+- Pipeline Monitoring and Logging
 
 ---
 
-## 🤝 Soft Skills
-* Problem Solving
-* Team Collaboration
-* Quick Learner
-* Time Management
+## Featured Data Engineering Projects
+
+### E-Commerce ETL Data Pipeline
+
+Tech Stack: Python, Pandas, CSV, ETL
+
+- Built an end-to-end ETL pipeline for e-commerce order data.
+- Extracted raw data from CSV files using Pandas.
+- Implemented data validation and quality checks.
+- Handled duplicate records and invalid data.
+- Converted date fields and performed data transformations.
+- Calculated revenue using quantity and product price.
+- Generated a cleaned dataset as the final pipeline output.
+- Implemented logging and exception handling for pipeline monitoring.
+
+GitHub: [View Project](https://dinesh-vaish.github.io/Portfolio/)
 
 ---
 
-## 🎯 Career Objective
-To grow as a Software Engineer by designing scalable systems and delivering efficient, real-world software solutions.
+### Data Analysis and SQL Projects
 
----
+Tech Stack: Python, Pandas, SQL, MySQL
 
-## 📫 Let’s Connect
-💼 Open to internships, collaborations, and learning opportunities  
-📩 Reach me via **LinkedIn** or **Email**
+- Performed data cleaning and transformation.
+- Used SQL queries for data analysis and reporting.
+- Worked with JOINs, GROUP BY, subqueries, and aggregations.
+- Practiced real-world data processing scenarios.
 
----
-
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Dineshkumarvaishya&theme=tokyonight&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=Dineshkumarvaishya&theme=tokyonight)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshkumarvaishya&theme=tokyonight&layout=compact)
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-### 🔝 Top Contributed Repositories
-![](https://github-contributor-stats.vercel.app/api?username=Dineshkumarvaishya&limit=5&theme=merko&combine_all_yearly_contributions=true)
-
-<!-- Final Professional GitHub README -->
+GitHub: [View](https://github.com/Dinesh-vaish/ecommerce-etl-pipeline)
