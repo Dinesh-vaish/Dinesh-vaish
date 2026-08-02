@@ -19,11 +19,6 @@ Email Me 👉 ✉️ **dineshvaaishya210@gmail.com** For Collaboration/Project o
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dineshbais2005@gmail.com)
 
 ---
-<!-- Snake Game Repo View -->
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
 ## 💻 Tech Stack
 
 ### Languages
