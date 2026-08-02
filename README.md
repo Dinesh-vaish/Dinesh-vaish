@@ -90,7 +90,7 @@ Tech Stack: Python, Pandas, CSV, ETL
 - Generated a cleaned dataset as the final pipeline output.
 - Implemented logging and exception handling for pipeline monitoring.
 
-GitHub: [View Project](https://dinesh-vaish.github.io/Portfolio/)
+GitHub: [View Project](https://github.com/Dinesh-vaish/ecommerce-etl-pipeline)
 
 ---
 
@@ -103,4 +103,4 @@ Tech Stack: Python, Pandas, SQL, MySQL
 - Worked with JOINs, GROUP BY, subqueries, and aggregations.
 - Practiced real-world data processing scenarios.
 
-GitHub: [View](https://github.com/Dinesh-vaish/ecommerce-etl-pipeline)
+GitHub: [View](https://github.com/Dinesh-vaish/raghurajeng)
